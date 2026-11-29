@@ -36,9 +36,10 @@ AltStore / SideStore / LiveContainer 兼容的自用软件源，当前收录：
 
 ## 四、自动监控更新
 
-- Actions 每 6 小时检查一次 `Reukix/Reloc` 的最新 Release，发现新版本自动改 `source.json` 并提交；手机端下拉刷新源即可看到更新。
-- 也可在仓库 **Actions → Update Reloc Source → Run workflow** 手动触发。
-- iPadn 与 WQ Files 条目目前为**静态锁定版本**，未纳入自动轮询；需要更新时手动改 `source.json` 对应字段即可。
+- Actions 每 6 小时分别检查三个仓库的最新 Release：`Reukix/Reloc`、`mengangs/ipadn`、`kolbicz/WQFiles`；发现新版本自动改 `source.json` 对应条目并提交，手机端下拉刷新源即可看到更新。
+- 脚本只刷新版本号、发布时间、IPA 直链、体积与更新说明；图标、Bundle ID、最低系统等固定字段保留不动。
+- 也可在仓库 **Actions → Update Reloc Source → Run workflow** 手动触发一次。
+- 新增被监控应用时，在 `update_source.py` 的 `MONITORS` 列表里按格式加一条（Bundle ID、仓库名、IPA 文件名正则）即可。
 
 ## 五、免责与使用边界
 
