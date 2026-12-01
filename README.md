@@ -21,8 +21,11 @@ AltStore / SideStore / LiveContainer 兼容的自用软件源，当前收录：
 ## 一、源地址（已部署到本仓库 Pages）
 
 - 软件源：`https://chuhuifeng.github.io/sideload-source/source.json`
-- Reloc 图标：`https://chuhuifeng.github.io/sideload-source/icon.png`
+- 源图标：`https://chuhuifeng.github.io/sideload-source/icon.png`
+- Reloc 图标：`https://chuhuifeng.github.io/sideload-source/reloc-icon.png`
 - WeBox 图标：`https://chuhuifeng.github.io/sideload-source/webox-icon.png`
+
+> 仓库已从 `reloc-source` 更名为 `sideload-source`，源地址随之变化。若之前添加过旧地址 `https://chuhuifeng.github.io/reloc-source/source.json`，请删除后重新添加新地址（旧地址已失效）。
 
 ## 二、添加到侧载工具
 
@@ -41,7 +44,7 @@ AltStore / SideStore / LiveContainer 兼容的自用软件源，当前收录：
 
 - Actions 每 6 小时分别检查四个仓库的最新 Release：`Reukix/Reloc`、`mengangs/ipadn`、`kolbicz/WQFiles`、`zhangx16/WeBox-for-IOS`；发现新版本自动改 `source.json` 对应条目并提交，手机端下拉刷新源即可看到更新。
 - 脚本只刷新版本号、发布时间、IPA 直链、体积与更新说明；图标、Bundle ID、最低系统等固定字段保留不动。
-- 也可在仓库 **Actions → Update Reloc Source → Run workflow** 手动触发一次。
+- 也可在仓库 **Actions → Update Sideload Source → Run workflow** 手动触发一次。
 - 新增被监控应用时，在 `update_source.py` 的 `MONITORS` 列表里按格式加一条（Bundle ID、仓库名、IPA 文件名正则）即可。
 
 ## 五、免责与使用边界
