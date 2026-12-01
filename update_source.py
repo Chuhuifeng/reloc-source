@@ -45,7 +45,7 @@ MONITORS = [
 
 HEADERS = {
     "Accept": "application/vnd.github+json",
-    "User-Agent": "reloc-source-updater",
+    "User-Agent": "sideload-source-updater",
 }
 
 BODY_LIMIT = 1200

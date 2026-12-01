@@ -20,9 +20,9 @@ AltStore / SideStore / LiveContainer 兼容的自用软件源，当前收录：
 
 ## 一、源地址（已部署到本仓库 Pages）
 
-- 软件源：`https://chuhuifeng.github.io/reloc-source/source.json`
-- Reloc 图标：`https://chuhuifeng.github.io/reloc-source/icon.png`
-- WeBox 图标：`https://chuhuifeng.github.io/reloc-source/webox-icon.png`
+- 软件源：`https://chuhuifeng.github.io/sideload-source/source.json`
+- Reloc 图标：`https://chuhuifeng.github.io/sideload-source/icon.png`
+- WeBox 图标：`https://chuhuifeng.github.io/sideload-source/webox-icon.png`
 
 ## 二、添加到侧载工具
 
