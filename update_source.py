@@ -35,6 +35,12 @@ MONITORS = [
         "repo": "kolbicz/WQFiles",
         "asset_pattern": r"wqfiles\.ipa$",
     },
+    {
+        "bundle": "com.zhangx16.WeBox",
+        "repo": "zhangx16/WeBox-for-IOS",
+        # 资产名形如 WeBox-0.2.0-unsigned.ipa
+        "asset_pattern": r"webox.*unsigned\.ipa$",
+    },
 ]
 
 HEADERS = {
